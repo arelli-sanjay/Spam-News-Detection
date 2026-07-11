@@ -1,68 +1,87 @@
-#  Spam News Detection using Machine Learning
+## Spam News Detection
 
-###  Introduction
+## Overview
 
-This project builds a **Spam News Detection system** that classifies news articles as either **real or fake (spam)** using **Natural Language Processing (NLP)** and **Machine Learning**.
-It applies data cleaning, feature extraction, and text classification techniques to identify misleading information automatically.
-The project demonstrates the end-to-end application of ML in detecting fake news — a key challenge in today’s digital world.
+Spam News Detection is a machine learning project to classify news articles as genuine or spam based on their text content. The project applies Natural Language Processing (NLP) techniques to clean and pre-process the text and then converts it to numerical features using TF-IDF Vectorization. Then, a Multinomial Naive Bayes classifier is trained for predicting the category of unseen news articles.
 
----
+The objective of this project is to learn the practical side of text classification, machine learning workflows and Natural Language Processing using Python and Scikit-learn.
 
-###  Project Overview
+## Features
 
-The system follows a structured workflow:
+### News Categorization
+- Categorizes news articles as real or spam
+- Custom news text category prediction
+- Prediction process that is lightweight and fast
 
-1. **Data Loading** – Importing a labeled dataset of true and fake news articles.
-2. **Text Preprocessing** – Cleaning text using tokenization, stopword removal, and stemming.
-3. **Feature Extraction** – Converting text into numerical vectors using **TF-IDF Vectorization**.
-4. **Model Training** – Using algorithms like **Logistic Regression**, **Naive Bayes**, and **SVM** for classification.
-5. **Evaluation** – Measuring performance using accuracy, precision, recall, and F1-score.
+### Preprocessing of Text
+- Converts text to lower case
+- Eliminates special characters
+- Remove stop words in English
+- Lemmatize the words to normalize them
 
----
+### Machine Learning
+- TF-IDF feature extraction
+- Naive Bayes Classifier (Multinomial)
+- pipeline for text classification
 
-###  Dataset Information
+### Model Evaluation 
+- Training and testing dataset split 
+- Evaluation of model accuracy
+- Customized news forecast
 
-* The dataset contains labeled news articles categorized as **True** or **Fake**.
-* Each record includes:
+## Tech Stack
 
-  * **Title**
-  * **Text**
-  * **Subject**
-  * **Date**
-* The dataset is stored locally as `dataset/fake_or_real_news.csv`.
+### Programming Language
+- Python
 
----
+### Libraries
+- Pandas
+- NumPy
+- NLTK
+- Scikit-learn
+- Regular Expressions
 
-###  Tools & Libraries Used
+### Machine Learning
+- TF-IDF Vectorizer
+- Multinomial Naive Bayes
 
-* **Python 3.12**
-* **Pandas**, **NumPy** – Data preprocessing and manipulation
-* **NLTK** – Text tokenization and normalization
-* **Scikit-learn** – TF-IDF vectorization, model building, and evaluation
-* **Matplotlib**, **Seaborn** – Performance visualization
+### Development Tools
+- Jupyter Notebook
+- Git
+- GitHub
+- Visual Studio Code
 
----
+## How it Works
 
-###  Implementation Summary
+1. Load the real news and spam news datasets.
+2. Annotate both datasets
+3. Mix and combine the data.
+4. Use NLP techniques to clean and pre-process the news text.
+5. Transform text to numerical features by TF-IDF Vectorization.
+6. Divide the data into training and test sets.
+7. Create a Multinomial Naive Bayes Classifier.
+8. Evaluate the model on the test data.
+9. Type your own news text to predict if it is real or spam.
 
-* Loaded and cleaned the dataset using **Pandas**.
-* Processed text data to remove noise and extract meaningful tokens.
-* Converted text into TF-IDF features to represent words numerically.
-* Trained multiple ML models and compared their performance.
-* The **Logistic Regression model** achieved the best accuracy (~95%) in classifying fake vs. real news.
+##  Installation 
 
----
+### Open Project
+1. Clone or download this repository.
+2. Launch the project folder in Jupyter Notebook or Visual Studio Code.
+3. Install necessary Python libraries.
+4. Copy the dataset files (`TrueData.xlsx` and `FalseData.xlsx`) to the project folder.
+5. Run each of the notebook cells in order.
+6. Enter custom news text to test the model trained.
 
-###  Results
+## What I Learned
 
-| Model               | Accuracy | Precision | Recall | F1-Score |
-| ------------------- | -------- | --------- | ------ | -------- |
-| Logistic Regression | 95%      | 94%       | 95%    | 94%      |
-| Naive Bayes         | 92%      | 91%       | 92%    | 91%      |
-| SVM                 | 93%      | 92%       | 93%    | 92%      |
+Developing this project helped me understand how Natural Language Processing and machine learning work together to classify text data, while giving me practical experience in data preprocessing, feature extraction, model training, and real-time prediction.
 
- The results confirm that traditional ML models, combined with TF-IDF features, can effectively classify news authenticity.
+## Author
 
----
+**ARELLI SANJAY**
+- GitHub: https://github.com/arelli-sanjay
+- Linkedin: https://www.linkedin.com/in/sanjay-arelli-2b0970383/
 
-
+## Support
+If you like the Spam News Detection consider giving it a star, on GitHub.
